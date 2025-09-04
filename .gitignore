@@ -1,0 +1,4 @@
+ns300-logger.service
+ns300-tee.service
+txt
+/logs
